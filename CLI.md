@@ -17,4 +17,7 @@ A list of commands for Wordpress Command Line instructions.
 * Import content from [demo site](http://lab.cogdogblog.com/collector/)  available in this repo https://github.com/cogdog/tru-collector/blob/master/data/tru-collector.xml
 * Assign the **main** menu location to **Primary Location**
 
+## Flush Rewrite
+* from **Settings** -> **Permalinks** just **Save** to force a flush of rewrite rules (or use /post_name] rewrite pattern
+
 
