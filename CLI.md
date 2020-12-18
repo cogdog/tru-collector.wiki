@@ -5,7 +5,7 @@ A list of commands for Wordpress Command Line instructions.
 * Install latest release of TRU Collector theme from this repo
 
 ## Plugins to install & activate
-* install/activate Remove Dashboard Access plugin https://wordpress.org/plugins/remove-dashboard-access-for-non-admins/
+* Remove Dashboard Access plugin https://wordpress.org/plugins/remove-dashboard-access-for-non-admins/ (no longer needed)
 * install/activate iOS Images Fixer plugin https://wordpress.org/plugins/ios-images-fixer/
 
 ## Suggested Plugins to install, leave for site owner to activate
